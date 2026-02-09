@@ -1,0 +1,56 @@
+{
+  "workshops": [
+    {
+      "id": "photo",
+      "title": "Introductie Fotografie",
+      "duration": "60 min",
+      "price": 15
+    },
+    {
+      "id": "web",
+      "title": "Webdesign Basics",
+      "duration": "60 min",
+      "price": 20
+    },
+    {
+      "id": "video",
+      "title": "Videobewerking",
+      "duration": "60 min",
+      "price": 25
+    }
+  ],
+  "levels": [
+    {
+      "id": "beginner",
+      "title": "Beginner",
+      "surcharge": 0
+    },
+    {
+      "id": "advanced",
+      "title": "Gevorderd",
+      "surcharge": 5
+    },
+    {
+      "id": "expert",
+      "title": "Expert",
+      "surcharge": 10
+    }
+  ],
+  "extras": [
+    {
+      "id": "none",
+      "title": "Geen extra",
+      "surcharge": 0
+    },
+    {
+      "id": "materials",
+      "title": "Materiaalpakket",
+      "surcharge": 10
+    },
+    {
+      "id": "lunch",
+      "title": "Lunch",
+      "surcharge": 7
+    }
+  ]
+}
